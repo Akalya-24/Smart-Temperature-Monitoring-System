@@ -62,28 +62,14 @@ The temperature and corresponding status are displayed continuously in the Seria
 | 25°C – 30°C | Yellow LED | OFF |
 | Above 30°C | Red LED | ON |
 
-## 7. Circuit Diagram
 
-![Circuit Diagram](circuit.png)
-
-## 8. Simulation Outputs
-
-### Normal Temperature Condition
-![Normal Condition](normal.png)
-
-### Warning Temperature Condition
-![Warning Condition](warning.png)
-
-### High Temperature Alert
-![High Temperature](high_temperature.png)
-
-## 9. Software Used
+## 7. Software Used
 
 - Tinkercad Circuits
 - Arduino IDE
 - Embedded C/C++ Programming
 
-## 10. Applications
+## 8. Applications
 
 - Temperature monitoring systems
 - Smart home automation
@@ -91,7 +77,7 @@ The temperature and corresponding status are displayed continuously in the Seria
 - Electronic equipment monitoring
 - Basic environmental monitoring
 
-## 11. Conclusion
+## 9. Conclusion
 
 The Smart Temperature Monitoring and Alert System successfully demonstrates sensor-based automation using Arduino UNO and a TMP36 temperature sensor.
 
@@ -99,6 +85,6 @@ The system identifies different temperature conditions using LEDs and provides a
 
 This project demonstrates the practical application of sensors, conditional statements, automation, and real-time monitoring.
 
-## 12. Author
+## 10. Author
 
 Developed as part of the Embedded Systems and IoT Internship - Task 3.
